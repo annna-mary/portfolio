@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Annamary Shiju | BCA Student Portfolio</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@400;500;600;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<!-- Loading screen -->
+<div id="loader" aria-hidden="true"><p><span style="--i:0">A</span><span style="--i:1">N</span><span style="--i:2">N</span><span style="--i:3">A</span><span style="--i:4">M</span><span style="--i:5">A</span><span style="--i:6">R</span><span style="--i:7">Y</span> <span style="--i:9">S</span><span style="--i:10">H</span><span style="--i:11">I</span><span style="--i:12">J</span><span style="--i:13">U</span></p><div class="bar"></div></div>
+<header class="nav">
+  <a href="#home" class="logo">ANNAMARY</a>
+  <button id="menu" class="icon" aria-label="Open menu" aria-expanded="false">☰</button>
+  <nav id="links">
+    <a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#achievements">Achievements</a><a href="#projects">Projects</a><a href="#certifications">Certifications</a><a href="#activities">Activities</a><a href="#education">Education</a><a href="#contact">Contact</a>
+  </nav>
+  <a class="more collab" href="#contact">Let’s connect</a>
+  <button id="theme" class="icon" aria-label="Switch light or dark mode">◐</button>
+</header>
+
+<main>
+<section id="home" class="hero">
+  <h1>ANNAMARY</h1>
+  <div class="intro">
+    <div>
+      <p class="lead">Learning to turn curious ideas into working code.</p>
+      <p>Annamary Shiju, BCA 1st-year student at Jain University. Passionate about programming, technology and problem-solving, and building skills through projects.</p>
+      <p class="typing">Currently exploring <span id="typed">Python</span></p>
+      <div class="row"><a class="more" href="#projects">View my projects</a><button class="more" id="resume">Download resume</button></div>
+      <div class="row"><a class="more" data-link="github" href="#">GitHub</a><a class="more" data-link="linkedin" href="#">LinkedIn</a></div>
+    </div>
+    <figure><img id="photo" alt="Profile photo placeholder for Annamary Shiju"><figcaption><span>Annamary Shiju</span><span>BCA, year 1</span></figcaption></figure>
+  </div>
+</section>
+
+<section id="about">
+  <h2><span>About</span>me</h2>
+  <p class="statement">I’m a first-year student who likes understanding how things work. <span>I’m here to learn, build and improve one project at a time.</span></p>
+  <div class="grid">
+    <article class="card"><h3>Why BCA</h3><p>I chose BCA to understand how software works and to learn to build it myself.</p></article>
+    <article class="card"><h3>What interests me</h3><p>Programming, web design and solving problems step by step.</p></article>
+    <article class="card"><h3>Learning goals</h3><p>Strengthen C and Python, learn data structures and finish small projects.</p></article>
+    <article class="card"><h3>Where I’m heading</h3><p>A career in software, after trying different areas to find what suits me.</p></article>
+  </div>
+</section>
+
+<section id="skills"><h2><span>Skills I’m</span>building</h2><div class="grid" id="skillList"></div></section>
+
+<section id="achievements" class="spotlight">
+  <h2><span>Milestones and</span>achievements</h2>
+  <p>Sample placeholders only. Replace them with real achievements.</p>
+  <div class="row" id="filters"></div>
+  <div class="grid" id="achList"></div>
+</section>
+
+<section id="projects"><h2><span>Latest</span>projects</h2><p>Project ideas to build. Update each one as you finish it.</p><div class="grid" id="projList"></div></section>
+<section id="certifications"><h2><span>Courses and</span>certifications</h2><div class="grid" id="certList"></div></section>
+<section id="activities"><h2><span>Workshops and</span>activities</h2><ol class="timeline" id="actList"></ol></section>
+
+<section id="education">
+  <h2><span>My</span>education</h2>
+  <ol class="timeline">
+    <li><h3>Bachelor of Computer Applications (BCA)</h3><p>First year, Jain University (college and university)</p><p>Expected graduation: [year]</p></li>
+    <li><h3>[Previous qualification]</h3><p>[School or college name], [year]</p></li>
+  </ol>
+</section>
+
+<section id="contact">
+  <h2><span>Let’s</span>connect</h2>
+  <div class="split">
+    <div>
+      <p>Email: <a data-link="email" href="#">[your email]</a></p>
+      <p><a data-link="linkedin" href="#">LinkedIn</a> and <a data-link="github" href="#">GitHub</a></p>
+      <p>Location: [optional]</p>
+    </div>
+    <form id="form" class="card" novalidate>
+      <label>Name<input name="name"></label>
+      <label>Email<input name="email" type="email"></label>
+      <label>Subject<input name="subject"></label>
+      <label>Message<textarea name="message" rows="4"></textarea></label>
+      <p id="status" role="status"></p>
+      <button class="btn">Open in email app</button>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer>Annamary Shiju, BCA, Jain University</footer>
+<button id="top" class="btn" aria-label="Back to top">↑</button>
+<dialog id="preview"><h3 id="previewTitle"></h3><img id="previewImg" alt=""><p>Add the certificate image path in js/script.js.</p><button class="btn" id="close">Close</button></dialog>
+<p id="toast" role="status"></p>
+<script src="js/script.js"></script>
+</body>
+</html>
